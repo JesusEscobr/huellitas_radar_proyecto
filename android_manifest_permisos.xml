@@ -1,0 +1,13 @@
+<!-- android/app/src/main/AndroidManifest.xml -->
+<!-- 1) Dentro de <manifest>, ANTES de <application>: -->
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.CAMERA"/>
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+<uses-feature android:name="android.hardware.camera" android:required="false"/>
+
+<!-- 2) En la etiqueta <application>, agrega este atributo (HTTP sin SSL): -->
+<application
+    android:label="Huellitas Radar"
+    android:usesCleartextTraffic="true"
+    ... >

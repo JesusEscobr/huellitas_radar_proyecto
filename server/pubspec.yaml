@@ -1,0 +1,12 @@
+name: huellitas_backend
+description: API REST de Huellitas Radar (Dart puro + shelf + PostgreSQL).
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  shelf: ^1.4.2
+  shelf_router: ^1.1.4
+  postgres: ^3.4.0
